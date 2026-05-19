@@ -22,7 +22,11 @@
 
 11. git branch -m master main :  branch change ya rename karne ke liye
 
-11. git log : Pichle commits dikhata hai
+12. git log : Pichle commits dikhata hai
+
+13. git config --global user.name  ( to check or set name )
+
+14. git config --global user.email ( to check or set email )
 
 -------------------------------------------------------------------------------------------------------------------------------------
 
